@@ -64,8 +64,8 @@ stages:
               steps:
                 - script: java -jar $(Pipeline.Workspace)/app/roombook-api-1.0.0-SNAPSHOT.jar
                   displayName: Lancer l'application
-                  
-- stage: Image
+
+  - stage: Image
     dependsOn: Build
     condition: and(succeeded(), eq(variables['Build.SourceBranch'], 'refs/heads/main'))
     jobs:
