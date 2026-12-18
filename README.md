@@ -15,3 +15,5 @@ sur le même créneau, ni au-delà de sa capacité.
 <!-- test cache -->
 
 Test cache Maven
+
+Test protection
